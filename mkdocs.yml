@@ -1,0 +1,75 @@
+site_name: IQWatch Fleet Command Center
+site_description: Centralized telemetry, health audits, and operational intelligence for the global IQWatch fleet.
+site_author: Principal Systems Architect
+
+theme:
+  name: material
+  font:
+    text: Roboto
+    code: Roboto Mono
+  palette:
+    - media: "(prefers-color-scheme: light)"
+      scheme: default
+      primary: black
+      accent: grey
+      toggle:
+        icon: material/brightness-7
+        name: Switch to dark mode
+    - media: "(prefers-color-scheme: dark)"
+      scheme: slate
+      primary: black
+      accent: grey
+      toggle:
+        icon: material/brightness-4
+        name: Switch to light mode
+  features:
+    - navigation.instant
+    - navigation.tracking
+    - navigation.sections
+    - search.suggest
+    - search.highlight
+
+markdown_extensions:
+  - admonition
+  - codehilite:
+      guess_lang: false
+  - toc:
+      permalink: true
+  - tables
+  - pymdownx.superfences
+  - pymdownx.details
+  - pymdownx.magiclink
+
+nav:
+  - Home: index.md
+  - Fleet Reports:
+    - March 18, 2026:
+      - Executive Summary: 2026-03-18/Fleet_Operations_Phase1_Executive_Report.md
+      - Global Health Scorecard: 2026-03-18/Fleet_Health_Scorecard_Summary.md
+      - IQW-9002 (Wakeside Lake): 2026-03-18/2026-03-18_IQW-9002_Health_Audit.md
+      - IQW-9003 (Chester Estates): 2026-03-18/2026-03-18_IQW-9003_Health_Audit.md
+      - IQW-9004 (Midland, TX): 2026-03-18/2026-03-18_IQW-9004_Health_Audit.md
+      - IQW-9007 (El Monte, CA): 2026-03-18/2026-03-18_IQW-9007_Health_Audit.md
+      - IQW-9008 (Boise, ID): 2026-03-18/2026-03-18_IQW-9008_Health_Audit.md
+      - IQW-9010 (Rexburg, ID): 2026-03-18/2026-03-18_IQW-9010_Health_Audit.md
+      - IQW-9011 (Hall Pond): 2026-03-18/2026-03-18_IQW-9011_Health_Audit.md
+      - IQW-9012 (Rexburg, ID): 2026-03-18/2026-03-18_IQW-9012_Health_Audit.md
+      - IQW-9013 (Rexburg, ID): 2026-03-18/2026-03-18_IQW-9013_Health_Audit.md
+      - IQW-9014 (Reno, NV): 2026-03-18/2026-03-18_IQW-9014_Health_Audit.md
+      - IQW-9015 (Marina Resort, AZ): 2026-03-18/2026-03-18_IQW-9015_Health_Audit.md
+      - IQW-9017 (N. Hollywood, CA): 2026-03-18/2026-03-18_IQW-9017_Health_Audit.md
+      - IQW-9018 (Junction City, OR): 2026-03-18/2026-03-18_IQW-9018_Health_Audit.md
+      - IQW-9019 (Esentia LA): 2026-03-18/2026-03-18_IQW-9019_Health_Audit.md
+      - IQW-9020 (Boise, ID): 2026-03-18/2026-03-18_IQW-9020_Health_Audit.md
+      - IQW-9021 (Rexburg, ID): 2026-03-18/2026-03-18_IQW-9021_Health_Audit.md
+      - IQW-9022 (Rexburg, ID): 2026-03-18/2026-03-18_IQW-9022_Health_Audit.md
+      - IQW-9023 (Myrtle Beach, SC): 2026-03-18/2026-03-18_IQW-9023_Health_Audit.md
+      - IQW-9024 (Alpine, UT): 2026-03-18/2026-03-18_IQW-9024_Health_Audit.md
+      - IQW-9025 (Bend, OR): 2026-03-18/2026-03-18_IQW-9025_Health_Audit.md
+      - IQW-9026 (Dallas, TX): 2026-03-18/2026-03-18_IQW-9026_Health_Audit.md
+      - IQW-9027 (Dallas, TX): 2026-03-18/2026-03-18_IQW-9027_Health_Audit.md
+      - IQW-9028 (Dallas, TX): 2026-03-18/2026-03-18_IQW-9028_Health_Audit.md
+      - IQW-9029 (Dallas, TX): 2026-03-18/2026-03-18_IQW-9029_Health_Audit.md
+      - IQW-9030 (Dallas, TX): 2026-03-18/2026-03-18_IQW-9030_Health_Audit.md
+      - IQW-9036 (Mesa, AZ): 2026-03-18/2026-03-18_IQW-9036_Health_Audit.md
+      - IQW-9041 (Los Angeles, CA): 2026-03-18/2026-03-18_IQW-9041_Health_Audit.md
