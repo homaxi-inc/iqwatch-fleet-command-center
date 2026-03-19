@@ -1,0 +1,5 @@
+.md-typeset table:not([class]) th,
+.md-typeset table:not([class]) td {
+  padding-top: 0.3rem;
+  padding-bottom: 0.3rem;
+}

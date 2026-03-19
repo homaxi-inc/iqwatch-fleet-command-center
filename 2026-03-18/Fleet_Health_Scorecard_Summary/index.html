@@ -1,0 +1,1677 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+  <head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+        <meta name="description" content="Centralized telemetry, health audits, and operational intelligence for the global IQWatch fleet.">
+      
+      
+        <meta name="author" content="Principal Systems Architect">
+      
+      
+      
+        <link rel="prev" href="../Fleet_Operations_Phase1_Executive_Report/">
+      
+      
+        <link rel="next" href="../2026-03-18_IQW-9002_Health_Audit/">
+      
+      
+        
+      
+      
+      <link rel="icon" href="../../assets/images/favicon.png">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.7.5">
+    
+    
+      
+        <title>Global Health Scorecard - IQWatch Fleet Command Center</title>
+      
+    
+    
+      <link rel="stylesheet" href="../../assets/stylesheets/main.484c7ddc.min.css">
+      
+        
+        <link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+      
+      
+
+
+    
+    
+      
+    
+    
+      
+        
+        
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto:300,300i,400,400i,700,700i%7CRoboto+Mono:400,400i,700,700i&display=fallback">
+        <style>:root{--md-text-font:"Roboto";--md-code-font:"Roboto Mono"}</style>
+      
+    
+    
+    <script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    
+      
+
+    
+    
+  </head>
+  
+  
+    
+    
+      
+    
+    
+    
+    
+    <body dir="ltr" data-md-color-scheme="default" data-md-color-primary="black" data-md-color-accent="grey">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer"></label>
+    <div data-md-component="skip">
+      
+        
+        <a href="#iqcloud-fleet-phase-1-global-health-scorecard" class="md-skip">
+          Skip to content
+        </a>
+      
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+    
+      
+
+  
+
+<header class="md-header md-header--shadow" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="Header">
+    <a href="../.." title="IQWatch Fleet Command Center" class="md-header__button md-logo" aria-label="IQWatch Fleet Command Center" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    <label class="md-header__button md-icon" for="__drawer">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+    </label>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            IQWatch Fleet Command Center
+          </span>
+        </div>
+        <div class="md-header__topic" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              Global Health Scorecard
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    
+      
+        <form class="md-header__option" data-md-component="palette">
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="(prefers-color-scheme: light)" data-md-color-scheme="default" data-md-color-primary="black" data-md-color-accent="grey"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+    
+      <label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a4 4 0 0 0-4 4 4 4 0 0 0 4 4 4 4 0 0 0 4-4 4 4 0 0 0-4-4m0 10a6 6 0 0 1-6-6 6 6 0 0 1 6-6 6 6 0 0 1 6 6 6 6 0 0 1-6 6m8-9.31V4h-4.69L12 .69 8.69 4H4v4.69L.69 12 4 15.31V20h4.69L12 23.31 15.31 20H20v-4.69L23.31 12z"/></svg>
+      </label>
+    
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="(prefers-color-scheme: dark)" data-md-color-scheme="slate" data-md-color-primary="black" data-md-color-accent="grey"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+    
+      <label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 18c-.89 0-1.74-.2-2.5-.55C11.56 16.5 13 14.42 13 12s-1.44-4.5-3.5-5.45C10.26 6.2 11.11 6 12 6a6 6 0 0 1 6 6 6 6 0 0 1-6 6m8-9.31V4h-4.69L12 .69 8.69 4H4v4.69L.69 12 4 15.31V20h4.69L12 23.31 15.31 20H20v-4.69L23.31 12z"/></svg>
+      </label>
+    
+  
+</form>
+      
+    
+    
+      <script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+    
+    
+    
+      
+      
+        <label class="md-header__button md-icon" for="__search">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        </label>
+        <div class="md-search" data-md-component="search" role="dialog">
+  <label class="md-search__overlay" for="__search"></label>
+  <div class="md-search__inner" role="search">
+    <form class="md-search__form" name="search">
+      <input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+      <label class="md-search__icon md-icon" for="__search">
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+      </label>
+      <nav class="md-search__options" aria-label="Search">
+        
+        <button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+        </button>
+      </nav>
+      
+        <div class="md-search__suggest" data-md-component="search-suggest"></div>
+      
+    </form>
+    <div class="md-search__output">
+      <div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+        <div class="md-search-result" data-md-component="search-result">
+          <div class="md-search-result__meta">
+            Initializing search
+          </div>
+          <ol class="md-search-result__list" role="presentation"></ol>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+      
+    
+    
+  </nav>
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+          
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+
+<nav class="md-nav md-nav--primary" aria-label="Navigation" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href="../.." title="IQWatch Fleet Command Center" class="md-nav__button md-logo" aria-label="IQWatch Fleet Command Center" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    IQWatch Fleet Command Center
+  </label>
+  
+  <ul class="md-nav__list" data-md-scrollfix>
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../.." class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Home
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+    
+  
+  
+  
+    
+    
+    
+    
+      
+        
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--active md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2" checked>
+        
+          
+          <label class="md-nav__link" for="__nav_2" id="__nav_2_label" tabindex="">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Fleet Reports
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_2_label" aria-expanded="true">
+          <label class="md-nav__title" for="__nav_2">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Fleet Reports
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+    
+  
+  
+  
+    
+    
+    
+    
+      
+    
+    
+    <li class="md-nav__item md-nav__item--active md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2_1" checked>
+        
+          
+          <label class="md-nav__link" for="__nav_2_1" id="__nav_2_1_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    March 18, 2026
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_2_1_label" aria-expanded="true">
+          <label class="md-nav__title" for="__nav_2_1">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    March 18, 2026
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../Fleet_Operations_Phase1_Executive_Report/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Executive Summary
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+    
+  
+  
+  
+    <li class="md-nav__item md-nav__item--active">
+      
+      <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+      
+      
+        
+      
+      
+        <label class="md-nav__link md-nav__link--active" for="__toc">
+          
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Global Health Scorecard
+  
+
+    
+  </span>
+  
+  
+
+          <span class="md-nav__icon md-icon"></span>
+        </label>
+      
+      <a href="./" class="md-nav__link md-nav__link--active">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Global Health Scorecard
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+      
+        
+
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#health-grade-legend" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Health Grade Legend:
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../2026-03-18_IQW-9002_Health_Audit/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    IQW-9002 (Wakeside Lake)
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../2026-03-18_IQW-9003_Health_Audit/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    IQW-9003 (Chester Estates)
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../2026-03-18_IQW-9004_Health_Audit/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    IQW-9004 (Midland, TX)
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../2026-03-18_IQW-9007_Health_Audit/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    IQW-9007 (El Monte, CA)
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../2026-03-18_IQW-9008_Health_Audit/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    IQW-9008 (Boise, ID)
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../2026-03-18_IQW-9010_Health_Audit/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    IQW-9010 (Rexburg, ID)
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../2026-03-18_IQW-9011_Health_Audit/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    IQW-9011 (Hall Pond)
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../2026-03-18_IQW-9012_Health_Audit/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    IQW-9012 (Rexburg, ID)
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../2026-03-18_IQW-9013_Health_Audit/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    IQW-9013 (Rexburg, ID)
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../2026-03-18_IQW-9014_Health_Audit/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    IQW-9014 (Reno, NV)
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../2026-03-18_IQW-9015_Health_Audit/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    IQW-9015 (Marina Resort, AZ)
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../2026-03-18_IQW-9017_Health_Audit/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    IQW-9017 (N. Hollywood, CA)
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../2026-03-18_IQW-9018_Health_Audit/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    IQW-9018 (Junction City, OR)
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../2026-03-18_IQW-9019_Health_Audit/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    IQW-9019 (Esentia LA)
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../2026-03-18_IQW-9020_Health_Audit/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    IQW-9020 (Boise, ID)
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../2026-03-18_IQW-9021_Health_Audit/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    IQW-9021 (Rexburg, ID)
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../2026-03-18_IQW-9022_Health_Audit/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    IQW-9022 (Rexburg, ID)
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../2026-03-18_IQW-9023_Health_Audit/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    IQW-9023 (Myrtle Beach, SC)
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../2026-03-18_IQW-9024_Health_Audit/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    IQW-9024 (Alpine, UT)
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../2026-03-18_IQW-9025_Health_Audit/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    IQW-9025 (Bend, OR)
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../2026-03-18_IQW-9026_Health_Audit/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    IQW-9026 (Dallas, TX)
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../2026-03-18_IQW-9027_Health_Audit/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    IQW-9027 (Dallas, TX)
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../2026-03-18_IQW-9028_Health_Audit/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    IQW-9028 (Dallas, TX)
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../2026-03-18_IQW-9029_Health_Audit/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    IQW-9029 (Dallas, TX)
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../2026-03-18_IQW-9030_Health_Audit/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    IQW-9030 (Dallas, TX)
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../2026-03-18_IQW-9036_Health_Audit/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    IQW-9036 (Mesa, AZ)
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../2026-03-18_IQW-9041_Health_Audit/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    IQW-9041 (Los Angeles, CA)
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#health-grade-legend" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Health Grade Legend:
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              
+              <article class="md-content__inner md-typeset">
+                
+                  
+
+
+
+<h1 id="iqcloud-fleet-phase-1-global-health-scorecard">IQCloud Fleet Phase 1: Global Health Scorecard<a class="headerlink" href="#iqcloud-fleet-phase-1-global-health-scorecard" title="Permanent link">&para;</a></h1>
+<p><strong>Date:</strong> March 18, 2026</p>
+<p>The following scorecard provides a macroscopic overview of the 26 primary IQWatch nodes audited during the Phase 1 fleet review. The health scores reflect a combination of 30-day battery resilience, real-time telemetry uptime, and physical hardware/wiring integrity.</p>
+<h3 id="health-grade-legend">Health Grade Legend:<a class="headerlink" href="#health-grade-legend" title="Permanent link">&para;</a></h3>
+<ul>
+<li>🟢 <strong>A (Gold Standard)</strong>: 100% Uptime, battery reaches &gt;14.2V (Float) daily, minimum voltage &gt;12.8V. High autonomy margin.</li>
+<li>🟡 <strong>B (Yellow Alert)</strong>: Currently online and recovered, but suffered a severe deep discharge (&lt;11.5V) in the last 30 days due to weather.</li>
+<li>🟠 <strong>C (Orange Alert)</strong>: Online but chronically undercharging (voltage maxes out &lt;14.0V) and hovering near LVD thresholds.</li>
+<li>🔴 <strong>F (Fatal / Blackout)</strong>: Offline due to catastrophic energy collapse (&lt;11.1V LVD), physical network failure, or confirmed hardware damage (bypassed MPPT).</li>
+</ul>
+<hr />
+<table>
+<thead>
+<tr>
+<th style="text-align: left;">Site ID</th>
+<th style="text-align: left;">Location</th>
+<th style="text-align: left;">MPPT Serial</th>
+<th style="text-align: left;">Firmware</th>
+<th style="text-align: left;">30d Min (V)</th>
+<th style="text-align: left;">Daily Peak (V)</th>
+<th style="text-align: left;">Avg Load</th>
+<th style="text-align: left;">Health Score</th>
+<th style="text-align: left;">Audit Notes &amp; Insights</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;"><strong>IQW-9029</strong></td>
+<td style="text-align: left;">Dallas, TX</td>
+<td style="text-align: left;">HQ2407MZ9G3</td>
+<td style="text-align: left;">V2.x</td>
+<td style="text-align: left;">13.03 V</td>
+<td style="text-align: left;">15.70 V</td>
+<td style="text-align: left;">14.5 W</td>
+<td style="text-align: left;">🟢 <strong>A+</strong></td>
+<td style="text-align: left;">Perfect health. Fully active site, high solar yield.</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>IQW-9026</strong></td>
+<td style="text-align: left;">Dallas, TX</td>
+<td style="text-align: left;">HQ2407X3TNJ</td>
+<td style="text-align: left;">V2.x</td>
+<td style="text-align: left;">12.86 V</td>
+<td style="text-align: left;">14.71 V</td>
+<td style="text-align: left;">12.8 W</td>
+<td style="text-align: left;">🟢 <strong>A+</strong></td>
+<td style="text-align: left;">Textbook stability. Huge energy buffer.</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>IQW-9030</strong></td>
+<td style="text-align: left;">Dallas, TX</td>
+<td style="text-align: left;">HQ2407QFKD4</td>
+<td style="text-align: left;">V2.x</td>
+<td style="text-align: left;">13.04 V</td>
+<td style="text-align: left;">15.00 V</td>
+<td style="text-align: left;">13.5 W</td>
+<td style="text-align: left;">🟢 <strong>A+</strong></td>
+<td style="text-align: left;">Perfect health. Dallas standard configuration.</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>IQW-9028</strong></td>
+<td style="text-align: left;">Dallas, TX</td>
+<td style="text-align: left;">HQ2407GZQN7</td>
+<td style="text-align: left;">V2.x</td>
+<td style="text-align: left;">13.03 V</td>
+<td style="text-align: left;">14.69 V</td>
+<td style="text-align: left;">13.0 W</td>
+<td style="text-align: left;">🟢 <strong>A+</strong></td>
+<td style="text-align: left;">Perfect health. Consistent 14.5V+ charging.</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>IQW-9036</strong></td>
+<td style="text-align: left;">Mesa, AZ</td>
+<td style="text-align: left;">HQ2513VYPQX</td>
+<td style="text-align: left;">V2.x</td>
+<td style="text-align: left;">13.00 V</td>
+<td style="text-align: left;">15.57 V</td>
+<td style="text-align: left;">10.5 W</td>
+<td style="text-align: left;">🟢 <strong>A+</strong></td>
+<td style="text-align: left;">Exceptional performance in high-sunbelt region.</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>IQW-9015</strong></td>
+<td style="text-align: left;">Marina Resort, AZ</td>
+<td style="text-align: left;">HQ2304VTJEF</td>
+<td style="text-align: left;">V2.x</td>
+<td style="text-align: left;">13.21 V</td>
+<td style="text-align: left;">14.57 V</td>
+<td style="text-align: left;">7.5 W</td>
+<td style="text-align: left;">🟢 <strong>A+</strong></td>
+<td style="text-align: left;">Extreme stability. Perfect 180Wh/day load balancing.</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>IQW-9041</strong></td>
+<td style="text-align: left;">Los Angeles, CA</td>
+<td style="text-align: left;">HQ2513A69PJ</td>
+<td style="text-align: left;">V1.0</td>
+<td style="text-align: left;">13.23 V</td>
+<td style="text-align: left;">13.94 V</td>
+<td style="text-align: left;">12.2 W</td>
+<td style="text-align: left;">🟢 <strong>A+</strong></td>
+<td style="text-align: left;">120Ah battery over-provisioned. Super-redundant.</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>IQW-9004</strong></td>
+<td style="text-align: left;">Midland, TX</td>
+<td style="text-align: left;">HQ2443XPTQY</td>
+<td style="text-align: left;">V2.x</td>
+<td style="text-align: left;">13.16 V</td>
+<td style="text-align: left;">14.49 V</td>
+<td style="text-align: left;">12.5 W</td>
+<td style="text-align: left;">🟢 <strong>A+</strong></td>
+<td style="text-align: left;">Flawless 30-day run. High battery safety margin.</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>IQW-9018</strong></td>
+<td style="text-align: left;">Junction City, OR</td>
+<td style="text-align: left;">HQ2443N7YFK</td>
+<td style="text-align: left;">V1.0</td>
+<td style="text-align: left;">13.22 V</td>
+<td style="text-align: left;">14.68 V</td>
+<td style="text-align: left;">6.0 W</td>
+<td style="text-align: left;">🟢 <strong>A</strong></td>
+<td style="text-align: left;">Highly efficient. Very low DoD.</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>IQW-9017</strong></td>
+<td style="text-align: left;">N. Hollywood, CA</td>
+<td style="text-align: left;">HQ2407967KM</td>
+<td style="text-align: left;">V1.0</td>
+<td style="text-align: left;">13.25 V</td>
+<td style="text-align: left;">14.96 V</td>
+<td style="text-align: left;">5.5 W</td>
+<td style="text-align: left;">🟢 <strong>A</strong></td>
+<td style="text-align: left;">Minimal load. Huge charging headroom.</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>IQW-9023</strong></td>
+<td style="text-align: left;">Myrtle Beach, SC</td>
+<td style="text-align: left;">HQ24074ZGEW</td>
+<td style="text-align: left;">V1.0</td>
+<td style="text-align: left;">13.23 V</td>
+<td style="text-align: left;">14.68 V</td>
+<td style="text-align: left;">8.0 W</td>
+<td style="text-align: left;">🟢 <strong>A</strong></td>
+<td style="text-align: left;">Robust load sizing. Solid 14.5V+ cycles.</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>IQW-9008</strong></td>
+<td style="text-align: left;">Boise, ID</td>
+<td style="text-align: left;">HQ2443C437V</td>
+<td style="text-align: left;">V1.0</td>
+<td style="text-align: left;">13.24 V</td>
+<td style="text-align: left;">14.89 V</td>
+<td style="text-align: left;">4.0 W</td>
+<td style="text-align: left;">🟢 <strong>A-</strong></td>
+<td style="text-align: left;">Ultra-low power node. No cameras active?</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>IQW-9011</strong></td>
+<td style="text-align: left;">Rexburg, ID</td>
+<td style="text-align: left;">HQ2443YUMQ2</td>
+<td style="text-align: left;">V1.0</td>
+<td style="text-align: left;">13.06 V</td>
+<td style="text-align: left;">14.91 V</td>
+<td style="text-align: left;">8.0 W</td>
+<td style="text-align: left;">🟢 <strong>A-</strong></td>
+<td style="text-align: left;">Perfect health, but MPPT suffers from "Zero Yield" bug.</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>IQW-9003</strong></td>
+<td style="text-align: left;">Rexburg, ID</td>
+<td style="text-align: left;">HQ244397FGJ</td>
+<td style="text-align: left;">V2.x</td>
+<td style="text-align: left;"><strong>11.21 V</strong></td>
+<td style="text-align: left;">14.97 V</td>
+<td style="text-align: left;">7.5 W</td>
+<td style="text-align: left;">🟡 <strong>B</strong></td>
+<td style="text-align: left;">Recovered, but survived a near-fatal winter shading event.</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>IQW-9019</strong></td>
+<td style="text-align: left;">Baton Rouge, LA</td>
+<td style="text-align: left;">HQ2407FFZ2C</td>
+<td style="text-align: left;">V2.x</td>
+<td style="text-align: left;"><strong>10.78 V</strong></td>
+<td style="text-align: left;">14.70 V</td>
+<td style="text-align: left;">5.5 W</td>
+<td style="text-align: left;">🟡 <strong>B</strong></td>
+<td style="text-align: left;">Recovered, but hit 0% SOC recently. Monitor closely.</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>IQW-9022</strong></td>
+<td style="text-align: left;">Rexburg, ID</td>
+<td style="text-align: left;">HQ24436N3NX</td>
+<td style="text-align: left;">V2.x</td>
+<td style="text-align: left;"><strong>11.07 V</strong></td>
+<td style="text-align: left;">14.72 V</td>
+<td style="text-align: left;">10.5 W</td>
+<td style="text-align: left;">🟡 <strong>B</strong></td>
+<td style="text-align: left;">Recovered, but thin autonomy margins for Idaho winter.</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>IQW-9024</strong></td>
+<td style="text-align: left;">Alpine, UT</td>
+<td style="text-align: left;">HQ2443CT74K</td>
+<td style="text-align: left;">V2.x</td>
+<td style="text-align: left;"><strong>10.84 V</strong></td>
+<td style="text-align: left;">14.69 V</td>
+<td style="text-align: left;">10.9 W</td>
+<td style="text-align: left;">🟡 <strong>B</strong></td>
+<td style="text-align: left;">Recovered from 10.8V snow-cover event. High winter risk.</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>IQW-9027</strong></td>
+<td style="text-align: left;">Dallas, TX</td>
+<td style="text-align: left;">HQ2407T3NQV</td>
+<td style="text-align: left;">V2.x</td>
+<td style="text-align: left;"><strong>10.90 V</strong></td>
+<td style="text-align: left;">14.73 V</td>
+<td style="text-align: left;">12.5 W</td>
+<td style="text-align: left;">🟡 <strong>B</strong></td>
+<td style="text-align: left;">Recovered, but suffered localized shading (parked truck?).</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>IQW-9021</strong></td>
+<td style="text-align: left;">Rexburg, ID</td>
+<td style="text-align: left;">HQ2407WM7RY</td>
+<td style="text-align: left;">V1.0</td>
+<td style="text-align: left;"><strong>11.17 V</strong></td>
+<td style="text-align: left;"><strong>13.73 V</strong></td>
+<td style="text-align: left;">9.5 W</td>
+<td style="text-align: left;">🟠 <strong>C</strong></td>
+<td style="text-align: left;">Chronic undercharge. Never reaches 14V. Imminent failure risk.</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>IQW-9002</strong></td>
+<td style="text-align: left;">Rexburg, ID</td>
+<td style="text-align: left;">HQ2443NK3YX</td>
+<td style="text-align: left;">V2.x</td>
+<td style="text-align: left;"><strong>11.30 V</strong></td>
+<td style="text-align: left;"><strong>14.01 V</strong></td>
+<td style="text-align: left;">7.0 W</td>
+<td style="text-align: left;">🟠 <strong>C</strong></td>
+<td style="text-align: left;">Struggling to charge in last 24h. High risk of LVD blackout.</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>IQW-9014</strong></td>
+<td style="text-align: left;">Reno, NV</td>
+<td style="text-align: left;">HQ2304XJ4GA</td>
+<td style="text-align: left;">V2.x</td>
+<td style="text-align: left;"><strong>10.78 V</strong></td>
+<td style="text-align: left;"><strong>13.23 V</strong></td>
+<td style="text-align: left;">8.5 W</td>
+<td style="text-align: left;">🔴 <strong>F</strong></td>
+<td style="text-align: left;"><strong>OFFLINE.</strong> Dead battery (10.78V) due to severe snow cover.</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>IQW-9020</strong></td>
+<td style="text-align: left;">Boise, ID</td>
+<td style="text-align: left;">HQ2407H9AND</td>
+<td style="text-align: left;">V2.x</td>
+<td style="text-align: left;"><strong>10.85 V</strong></td>
+<td style="text-align: left;"><strong>13.51 V</strong></td>
+<td style="text-align: left;">8.0 W</td>
+<td style="text-align: left;">🔴 <strong>F</strong></td>
+<td style="text-align: left;"><strong>OFFLINE.</strong> System died in last 24h. Thick snow suspected.</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>IQW-9013</strong></td>
+<td style="text-align: left;">Rexburg, ID</td>
+<td style="text-align: left;">HQ2443CDXYV</td>
+<td style="text-align: left;">V2.x</td>
+<td style="text-align: left;"><strong>11.16 V</strong></td>
+<td style="text-align: left;"><strong>13.62 V</strong></td>
+<td style="text-align: left;">9.0 W</td>
+<td style="text-align: left;">🔴 <strong>F</strong></td>
+<td style="text-align: left;"><strong>OFFLINE.</strong> Trapped in LVD blackout loop. Snow clearance needed.</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>IQW-9010</strong></td>
+<td style="text-align: left;">Rexburg, ID</td>
+<td style="text-align: left;">HQ2443D4GCX</td>
+<td style="text-align: left;">V2.x</td>
+<td style="text-align: left;">13.01 V</td>
+<td style="text-align: left;">15.01 V</td>
+<td style="text-align: left;">7.4 W</td>
+<td style="text-align: left;">🔴 <strong>F</strong></td>
+<td style="text-align: left;"><strong>OFFLINE.</strong> Network failure. Dead for 11 days (voltage was 13.2V).</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>IQW-9025</strong></td>
+<td style="text-align: left;">Bend, OR</td>
+<td style="text-align: left;">HQ2443MRXWF</td>
+<td style="text-align: left;">V1.0</td>
+<td style="text-align: left;">N/A</td>
+<td style="text-align: left;">N/A</td>
+<td style="text-align: left;">8.0 W</td>
+<td style="text-align: left;">🔴 <strong>F</strong></td>
+<td style="text-align: left;"><strong>OFFLINE.</strong> Telemetry blackout for &gt;6 months.</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>IQW-9007</strong></td>
+<td style="text-align: left;">El Monte, CA</td>
+<td style="text-align: left;">HQ2218U9W4A</td>
+<td style="text-align: left;">V2.x</td>
+<td style="text-align: left;"><strong>9.21 V</strong></td>
+<td style="text-align: left;"><strong>13.61 V</strong></td>
+<td style="text-align: left;"><strong>0.0 W</strong></td>
+<td style="text-align: left;">🔴 <strong>F</strong></td>
+<td style="text-align: left;"><strong>CRITICAL WIRING ERROR.</strong> Loads bypass MPPT. Battery destroyed.</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<p><em>Note: All "Zero Yield" bugs observed are hardware/firmware quirks of specific Victron MPPT batches and do not affect physical system energy flow.</em></p>
+
+
+
+
+
+
+
+
+
+
+
+
+                
+              </article>
+            </div>
+          
+          
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+      </main>
+      
+        <footer class="md-footer">
+  
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner md-grid">
+      <div class="md-copyright">
+  
+  
+    Made with
+    <a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+      Material for MkDocs
+    </a>
+  
+</div>
+      
+    </div>
+  </div>
+</footer>
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    
+      
+      
+      <script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.sections", "search.suggest", "search.highlight"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+    
+    
+      <script src="../../assets/javascripts/bundle.79ae519e.min.js"></script>
+      
+    
+  </body>
+</html>
