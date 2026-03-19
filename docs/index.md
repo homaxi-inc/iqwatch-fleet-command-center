@@ -3,9 +3,9 @@
 Welcome to the **IQWatch Fleet Command Center**. This portal serves as the authoritative source for high-resolution telemetry audits, fleet health analysis, and operational intelligence.
 
 ## Platform Architecture
-The IQWatch ecosystem is built on a Tesla-grade, dual-core embedded edge controller (IQEdge V2.x) that seamlessly integrates:
+The IQWatch ecosystem is built on a Tesla-grade, dual-core embedded edge controller (IQEdge) that seamlessly integrates:
 *   **Victron Energy MPPTs** for advanced solar charging and power management.
-*   **Teltonika LTE Routers** (RUT241/RUT242) for resilient, encrypted cellular backhaul.
+*   **Teltonika 4G Router** for resilient, encrypted cellular backhaul.
 *   **AWS Cloud Infrastructure** (IoT Core, Timestream, DynamoDB) for 5-minute interval time-series data storage and massive-scale OTA firmware orchestration.
 
 ## Fleet Intelligence
